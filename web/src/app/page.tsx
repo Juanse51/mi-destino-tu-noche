@@ -244,7 +244,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Banner Bar Week × Círculo Gastro */}
+      {/* Banner Bar Week Armenia 2026 */}
       <section className="pt-12">
         <BarWeekBanner />
       </section>
