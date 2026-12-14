@@ -8,6 +8,7 @@ import EstablecimientoCard from '@/components/EstablecimientoCard'
 import CategoriaCard from '@/components/CategoriaCard'
 import CiudadCard from '@/components/CiudadCard'
 import BarWeekBanner from '@/components/BarWeekBanner'
+import ExpobarBanner from '@/components/ExpobarBanner'
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://mi-destino-api.onrender.com/api/v1'
 
@@ -249,73 +250,10 @@ export default function HomePage() {
         <BarWeekBanner />
       </section>
 
-      {/* Banner Expobar 2026 */}
+      {/* Banner Expobar Fest 2027 */}
       <section className="pt-12 px-4">
         <div className="max-w-7xl mx-auto">
-          <div
-            className="relative rounded-3xl overflow-hidden border border-white/10"
-            style={{ background: 'linear-gradient(135deg, #0A0A0D 0%, #15151B 55%, #221B10 100%)' }}
-          >
-            {/* Brillo dorado */}
-            <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full blur-3xl opacity-15" style={{ backgroundColor: '#E9B863' }} />
-
-            <div className="relative z-10 p-8 md:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-12">
-              {/* Logo + frase */}
-              <div className="flex-1">
-                <a href="https://feriaexpobar.com/" target="_blank" rel="noopener noreferrer" className="inline-block mb-6">
-                  <Image
-                    src="/expobar_logo.png"
-                    alt="Expobar Colombia 2026"
-                    width={1118}
-                    height={325}
-                    className="h-14 md:h-16 w-auto"
-                  />
-                </a>
-                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/60 mb-3">
-                  <span className="w-1 h-4 rounded-full" style={{ backgroundColor: '#E9B863' }} />
-                  Organiza Asobares Colombia
-                </p>
-                <h2 className="font-display text-4xl md:text-5xl uppercase leading-[0.95] text-white">
-                  La cadena turística tiene una expo donde{' '}
-                  <span style={{ color: '#F2C77E' }}>nos encontraremos todos</span>
-                </h2>
-              </div>
-
-              {/* Save the date */}
-              <div className="w-full lg:w-[30rem] shrink-0">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] mb-3" style={{ color: '#F2C77E' }}>
-                  Save the date · Marzo 2027
-                </p>
-                <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 md:gap-3">
-                  <div className="col-span-2 sm:col-span-1 rounded-xl bg-white/5 border border-white/10 border-l-[3px] px-3 py-3" style={{ borderLeftColor: '#E9B863' }}>
-                    <p className="text-[11px] font-semibold uppercase tracking-widest text-white/60">Bogotá</p>
-                    <p className="font-display text-2xl leading-tight text-white whitespace-nowrap">2 · 3 Mar</p>
-                    <p className="text-xs italic text-white/50">Kinder</p>
-                  </div>
-                  <div className="rounded-xl bg-white/5 border border-white/10 border-l-[3px] px-3 py-3" style={{ borderLeftColor: '#E9B863' }}>
-                    <p className="text-[11px] font-semibold uppercase tracking-widest text-white/60">Armenia</p>
-                    <p className="font-display text-2xl leading-tight text-white whitespace-nowrap">4 Mar</p>
-                    <p className="text-xs italic text-white/50">Principal</p>
-                  </div>
-                  <div className="rounded-xl bg-white/5 border border-white/10 border-l-[3px] px-3 py-3" style={{ borderLeftColor: '#E9B863' }}>
-                    <p className="text-[11px] font-semibold uppercase tracking-widest text-white/60">Pereira</p>
-                    <p className="font-display text-2xl leading-tight text-white whitespace-nowrap">5 Mar</p>
-                    <p className="text-xs italic text-white/50">Cierre</p>
-                  </div>
-                </div>
-                <a
-                  href="https://feriaexpobar.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold uppercase tracking-wider shadow-lg transition hover:brightness-110"
-                  style={{ background: 'linear-gradient(180deg, #F5CE88 0%, #D99A4A 100%)', color: '#1A1206' }}
-                >
-                  Quiero ser parte
-                  <ArrowRight className="w-4 h-4" />
-                </a>
-              </div>
-            </div>
-          </div>
+          <ExpobarBanner />
         </div>
       </section>
 
